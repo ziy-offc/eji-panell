@@ -1,0 +1,15 @@
+# --- CONFIG WAJIB ---
+BOT_TOKEN=123456789:AAHgHs... (Token dari BotFather)
+OWNER=12345678 (ID Angka Telegram Kamu)
+
+# --- AKUN GMAIL PENGIRIM (SMTP) ---
+# Format: EMAIL(urutan)=emailnya APP_PASSWORD(urutan)=password_aplikasi
+# Password aplikasi buat di: myaccount.google.com -> Security -> 2FA -> App Passwords
+
+EMAIL1=akunpertama@gmail.com
+APP_PASSWORD1=abcd efgh ijkl mnop
+
+EMAIL2=akunkedua@gmail.com
+APP_PASSWORD2=qwert tyui opas dfgh
+
+# Bisa lanjut sampe EMAIL10...
